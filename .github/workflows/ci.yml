@@ -25,7 +25,7 @@ jobs:
       DRUG_LINE_OFFLINE: ${{ github.event.inputs.offline && '1' || '' }}
       DRUG_LINE_AUDIT_KEY: ${{ secrets.DRUG_LINE_AUDIT_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
